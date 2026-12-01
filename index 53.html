@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3d2e">
+<title>A tiny piece of Christmas magic</title>
+<style>
+:root{--pine:#0b3d2e;--pine2:#06281e;--red:#c72433;--gold:#f6c85f;--cream:#fffaf0;--ink:#17221e;--muted:#5e6b66;--white:#fff;--shadow:0 24px 70px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html{min-height:100%;background:var(--pine2)}body{margin:0;min-height:100vh;font-family:Inter,ui-rounded,"Segoe UI",Arial,sans-serif;color:var(--cream);background:radial-gradient(circle at 15% 15%,#176348 0,transparent 32%),radial-gradient(circle at 85% 85%,#7e1725 0,transparent 30%),linear-gradient(135deg,var(--pine),var(--pine2));overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1.2px,transparent 1.3px),radial-gradient(#fff 1px,transparent 1.1px);background-size:48px 48px,73px 73px;background-position:0 0,18px 27px;animation:fall 18s linear infinite}@keyframes fall{to{background-position:0 480px,18px 757px}}
+main{min-height:100vh;display:grid;place-items:center;padding:32px 18px}.stage{width:min(760px,100%);text-align:center}.eyebrow{margin:0 0 14px;text-transform:uppercase;letter-spacing:.18em;font-weight:800;font-size:.76rem;color:var(--gold)}h1{font-family:Georgia,serif;font-size:clamp(2.5rem,8vw,5.2rem);line-height:.94;margin:0 0 20px;text-wrap:balance}.intro{font-size:clamp(1rem,2.4vw,1.25rem);line-height:1.6;max-width:600px;margin:0 auto 28px;color:#f7efe1}.gift{position:relative;width:min(410px,90vw);height:250px;margin:40px auto 20px;border:0;background:transparent;cursor:pointer}.box{position:absolute;left:7%;right:7%;top:22%;bottom:0;background:linear-gradient(90deg,#9f1726,#d62f40 50%,#a91929);border-radius:8px;box-shadow:var(--shadow)}.lid{position:absolute;left:2%;right:2%;top:12%;height:28%;background:#df3949;border-radius:8px;box-shadow:0 8px 15px rgba(0,0,0,.18);transition:transform .55s cubic-bezier(.2,.8,.2,1)}.ribbon-v{position:absolute;top:12%;bottom:0;left:43%;width:14%;background:linear-gradient(90deg,#d39b25,var(--gold),#c9941f)}.ribbon-h{position:absolute;left:2%;right:2%;top:26%;height:14%;background:linear-gradient(#d39b25,var(--gold),#c9941f)}.bow:before,.bow:after{content:"";position:absolute;top:-2%;width:25%;height:25%;border:14px solid var(--gold);border-radius:60% 50% 60% 45%}.bow:before{left:25%;transform:rotate(22deg)}.bow:after{right:25%;transform:rotate(-22deg)}.gift:hover .lid,.gift:focus-visible .lid{transform:translateY(-10px) rotate(-2deg)}.gift:focus-visible{outline:5px solid var(--gold);outline-offset:8px;border-radius:12px}.tap{position:absolute;inset:auto 0 45px;color:#fff;font-weight:900;font-size:1.15rem;text-shadow:0 2px 3px #6d0e18}.hint{font-size:.92rem;color:#dccfc2}.reveal{display:none;background:var(--cream);color:var(--ink);border:5px solid var(--gold);border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:var(--shadow);position:relative;overflow:hidden}.reveal.show{display:block;animation:pop .6s cubic-bezier(.2,.9,.2,1)}@keyframes pop{from{opacity:0;transform:scale(.82) rotate(-2deg)}to{opacity:1;transform:none}}.reveal h2{font-family:Georgia,serif;color:var(--red);font-size:clamp(2.1rem,7vw,4.6rem);line-height:1;margin:5px 0 12px}.big{font-size:clamp(3rem,12vw,7rem);font-weight:1000;line-height:.9;color:var(--pine);letter-spacing:-.05em}.company{font-size:clamp(1.25rem,4vw,2rem);font-weight:850;margin:8px 0 22px}.price-card{background:#f4eddf;border:2px dashed #c9a84d;border-radius:14px;padding:18px;margin:22px auto;max-width:500px}.label{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:800}.value{display:block;font-size:clamp(2rem,8vw,4rem);font-weight:1000;color:var(--red);margin:4px 0}.detail{font-size:.9rem;color:var(--muted);line-height:1.5}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:2px solid var(--pine);border-radius:999px;padding:11px 18px;font:inherit;font-weight:850;cursor:pointer;background:var(--pine);color:#fff}.btn.secondary{background:transparent;color:var(--pine)}.btn:focus-visible{outline:4px solid #e5b637;outline-offset:3px}.smallprint{font-size:.75rem;color:#6e746f;max-width:560px;margin:22px auto 0;line-height:1.45}.confetti{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#c72433 0 3px,transparent 4px),radial-gradient(circle,#0b3d2e 0 3px,transparent 4px),radial-gradient(circle,#e6aa21 0 3px,transparent 4px);background-size:57px 61px,71px 67px,83px 79px;opacity:.12}.status{min-height:1.5em}.hide{display:none!important}@media(max-width:480px){main{padding:22px 12px}.gift{height:220px}.reveal{border-width:3px}.snow{animation:none}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@media print{body{background:#fff}.snow,.actions,.hint{display:none}main{padding:0}.stage>.eyebrow,.stage>h1,.stage>.intro,.gift{display:none}.reveal{display:block;box-shadow:none;border:4px solid #c9a84d}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<main>
+<section class="stage" aria-labelledby="title">
+<p class="eyebrow">A Secret Santa surprise</p>
+<h1 id="title">Something small.<br>Possibly mighty.</h1>
+<p class="intro">No socks. No novelty mug. No clues about who it is from. Just tap the present to unwrap a tiny stake in something rather more adventurous.</p>
+<button class="gift" id="unwrap" aria-controls="reveal" aria-expanded="false">
+<span class="box" aria-hidden="true"></span><span class="ribbon-v" aria-hidden="true"></span><span class="ribbon-h" aria-hidden="true"></span><span class="lid" aria-hidden="true"></span><span class="bow" aria-hidden="true"></span><span class="tap">Unwrap your gift</span>
+</button>
+<p class="hint" id="hint">From someone who is definitely not telling.</p>
+<article class="reveal" id="reveal" aria-live="polite" tabindex="-1">
+<div class="confetti" aria-hidden="true"></div>
+<p class="eyebrow" style="color:#9b7420">Merry Christmas</p>
+<h2>You now own</h2>
+<div class="big">100</div>
+<div class="company">shares in Arc Minerals Ltd</div>
+<div class="price-card">
+<span class="label">Estimated market value today</span>
+<strong class="value" id="totalValue">Checking…</strong>
+<div class="detail status" id="status">Fetching the latest available AIM price for ARCM.</div>
+</div>
+<p>Will it fund an early retirement? Almost certainly not. Might it make checking a share price unnecessarily exciting? Absolutely.</p>
+<div class="actions">
+<button class="btn" id="refresh">Refresh price</button>
+<button class="btn secondary" id="print">Print gift</button>
+</div>
+<p class="smallprint">This is a festive gift display, not investment advice or proof of legal ownership. The giver must arrange the actual transfer or purchase separately. AIM shares can be volatile and difficult to trade. Price data may be delayed.</p>
+</article>
+</section>
+</main>
+<script>
+const CONFIG={symbol:'ARCM.L',shares:100,fallbackPence:0.425,fallbackDate:'30 Nov 2026'};
+const unwrap=document.querySelector('#unwrap'),reveal=document.querySelector('#reveal'),hint=document.querySelector('#hint');
+function formatGBP(pence){return new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',minimumFractionDigits:2,maximumFractionDigits:2}).format((pence*CONFIG.shares)/100)}
+function showPrice(pence,label){document.querySelector('#totalValue').textContent=formatGBP(pence);document.querySelector('#status').textContent=`${pence.toFixed(3)}p per share · ${label}`}
+async function fetchPrice(){const status=document.querySelector('#status');status.textContent='Checking the latest available market price…';document.querySelector('#refresh').disabled=true;try{const url=`https://query1.finance.yahoo.com/v8/finance/chart/${CONFIG.symbol}?interval=1d&range=1d`;const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error('Price source unavailable');const j=await r.json();const result=j?.chart?.result?.[0];const price=result?.meta?.regularMarketPrice;if(typeof price!=='number')throw new Error('No price returned');const pence=result.meta.currency==='GBp'?price:price*100;const stamp=result.meta.regularMarketTime?new Date(result.meta.regularMarketTime*1000).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'}):'latest available quote';showPrice(pence,`${stamp}; market data may be delayed`)}catch(e){showPrice(CONFIG.fallbackPence,`reference quote from ${CONFIG.fallbackDate}; live feed unavailable`)}finally{document.querySelector('#refresh').disabled=false}}
+unwrap.addEventListener('click',()=>{unwrap.classList.add('hide');hint.classList.add('hide');reveal.classList.add('show');unwrap.setAttribute('aria-expanded','true');reveal.focus();fetchPrice()});
+document.querySelector('#refresh').addEventListener('click',fetchPrice);document.querySelector('#print').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>
